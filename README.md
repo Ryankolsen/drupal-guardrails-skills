@@ -1,6 +1,6 @@
 # Drupal Guardrails Skills
 
-A Claude Code plugin with 17 skills for Drupal 11 + DDEV development. Skills cover content modelling, Views, Single Directory Components, Canvas / Experience Builder, PHPUnit kernel tests, contrib patching, code review, and general development workflow.
+A Claude Code plugin with 18 skills for Drupal 11 + DDEV development. Skills cover content modelling, Views, Single Directory Components, Canvas / Experience Builder, PHPUnit kernel tests, contrib patching, code review, and general development workflow.
 
 ## Installation
 
@@ -16,7 +16,7 @@ ryankolsen/drupal-guardrails-skills
 
 Run `/plugin install` in Claude Code. When prompted, select **drupal-guardrails** from the list.
 
-All 17 skills become available immediately in any project. Claude Code auto-discovers them by description — no manual registration needed.
+All 18 skills become available immediately in any project. Claude Code auto-discovers them by description — no manual registration needed.
 
 ## Update
 
@@ -35,7 +35,7 @@ Most skills assume:
 - Config sync wired to a committed directory (e.g. `config/sync`)
 - `ddev drush`, `ddev exec composer phpcs`, `ddev exec composer phpstan`, `ddev exec phpunit` all available
 
-The workflow skills (`build-feature`, `commit`, `to-prd`, `to-issues`, `trim-a-skill`) work in any project without a Drupal/DDEV environment.
+The workflow skills (`build-feature`, `commit`, `write-a-prd`, `to-prd`, `to-issues`, `trim-a-skill`) work in any project without a Drupal/DDEV environment.
 
 ## Skills
 
@@ -55,6 +55,7 @@ The workflow skills (`build-feature`, `commit`, `to-prd`, `to-issues`, `trim-a-s
 | `drupal-core-update` | Update Drupal core to a new patch or security release via Composer. | Drupal |
 | `create-patch` | Create a Composer patch for a contrib module or untracked file. | Drupal |
 | `commit` | Commit changes following the conventions for the current repo — split logical commits, WHY-focused messages, no trailer. | General |
+| `write-a-prd` | Create a PRD from scratch — interviews the user, explores the codebase, and outputs a structured PRD as a GitHub issue. | General |
 | `to-prd` | Turn the current conversation context into a PRD and publish it to the project issue tracker. | General |
 | `to-issues` | Break a plan or PRD into independently-grabbable issues using tracer-bullet vertical slices. | General |
 | `trim-a-skill` | Refactor a bloated SKILL.md to use fewer tokens — move detail into reference files, cut what the agent already knows, tighten prose. | General |

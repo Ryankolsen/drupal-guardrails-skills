@@ -9,7 +9,7 @@
   "plugins": [
     {
       "name": "drupal-guardrails",
-      "description": "17 skills for Drupal 11 + DDEV development: content modelling, Views, Single Directory Components, Canvas, PHPUnit kernel tests, contrib patching, code review, and general workflow (PRDs, planning, committing).",
+      "description": "18 skills for Drupal 11 + DDEV development: content modelling, Views, Single Directory Components, Canvas, PHPUnit kernel tests, contrib patching, code review, and general workflow (PRDs, planning, committing).",
       "author": {
         "name": "Ryan Kolsen"
       },
